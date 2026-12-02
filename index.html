@@ -1,0 +1,1172 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇tv三秒进_蘑菇tv短视频社区_三秒进蘑菇tv频道指南</title>
+<meta name="description" content="蘑菇tv三秒进聚焦短视频社区的内容生态，梳理三秒进频道的更新节奏、热门创作者、分类入口与深度解析，适合想快速了解蘑菇tv内容分布的观众与创作者参考。">
+<meta name="keywords" content="蘑菇短视频社区,三秒进频道,短视频创作者榜单,蘑菇tv分类导航,短视频更新节奏">
+<style>
+:root{
+  --bg:#0e1015;
+  --bg-soft:#151821;
+  --panel:#1a1e29;
+  --panel-2:#212736;
+  --line:#2b3242;
+  --line-soft:#232936;
+  --text:#e8ebf2;
+  --text-2:#a8b0c2;
+  --text-3:#7a8398;
+  --brand:#b6f24a;
+  --brand-2:#7fd93f;
+  --accent:#ff7a59;
+  --accent-2:#5cc8ff;
+  --radius:14px;
+  --radius-sm:9px;
+  --shadow:0 10px 30px rgba(0,0,0,.35);
+  --maxw:1360px;
+  --sticky-h:104px;
+  --font:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:
+    radial-gradient(1200px 500px at 80% -10%,rgba(182,242,74,.08),transparent 60%),
+    radial-gradient(900px 420px at 0% 0%,rgba(92,200,255,.07),transparent 55%),
+    var(--bg);
+  color:var(--text);font-family:var(--font);font-size:15px;line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+h1,h2,h3,h4{margin:0;line-height:1.3;font-weight:700}
+p{margin:0}
+ul,ol{margin:0;padding:0;list-style:none}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--brand);outline-offset:2px;border-radius:4px}
+
+/* ============ 公告条 + 页头 吸顶 ============ */
+.sticky-wrap{position:sticky;top:0;z-index:60;backdrop-filter:blur(12px)}
+.announce{
+  background:linear-gradient(90deg,#1d2a12,#243019 55%,#1a2413);
+  border-bottom:1px solid #35441f;font-size:13px;color:#d6e8b8;
+}
+.announce .in{
+  max-width:var(--maxw);margin:0 auto;padding:8px 22px;display:flex;gap:14px;align-items:center;flex-wrap:wrap;
+}
+.announce .dot{width:7px;height:7px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px rgba(182,242,74,.15);flex:none}
+.announce strong{color:#eaf7cf;font-weight:600}
+.announce .ann-links{display:flex;gap:16px;margin-left:auto;flex-wrap:wrap}
+.announce .ann-links a{color:#b9cf92;border-bottom:1px dashed transparent}
+.announce .ann-links a:hover{color:#eaf7cf;border-bottom-color:#7fa64a}
+
+header.site{
+  background:rgba(14,16,21,.92);border-bottom:1px solid var(--line);
+}
+.head-in{
+  max-width:var(--maxw);margin:0 auto;padding:12px 22px;display:flex;align-items:center;gap:26px;
+}
+.brand{display:flex;align-items:center;gap:11px;flex:none}
+.brand .mark{width:40px;height:40px;flex:none}
+.brand .name{font-size:19px;font-weight:800;letter-spacing:.3px}
+.brand .name em{font-style:normal;color:var(--brand)}
+.brand .sub{display:block;font-size:10.5px;color:var(--text-3);font-weight:400;letter-spacing:2px;margin-top:-2px}
+nav.main{display:flex;gap:4px;flex-wrap:wrap;margin-left:6px}
+nav.main a{
+  padding:7px 12px;border-radius:8px;font-size:14px;color:var(--text-2);transition:.16s;white-space:nowrap;
+}
+nav.main a:hover{background:var(--panel-2);color:var(--text)}
+nav.main a.on{color:#101509;background:var(--brand);font-weight:600}
+.head-tools{display:flex;align-items:center;gap:10px;margin-left:auto;flex:none}
+.search{
+  display:flex;align-items:center;gap:6px;background:var(--panel);border:1px solid var(--line);
+  border-radius:10px;padding:5px 8px 5px 11px;
+}
+.search input{
+  background:transparent;border:0;color:var(--text);font-size:13.5px;width:150px;padding:4px 0;outline:none;
+}
+.search input::placeholder{color:var(--text-3)}
+.search button{
+  border:0;background:var(--panel-2);color:var(--text-2);border-radius:7px;padding:5px 10px;font-size:13px;cursor:pointer;
+}
+.search button:hover{background:#2c3444;color:var(--text)}
+.btn-ghost{
+  border:1px solid var(--line);background:transparent;color:var(--text-2);padding:8px 14px;border-radius:9px;
+  font-size:13.5px;cursor:pointer;transition:.16s;
+}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn-solid{
+  border:0;background:var(--brand);color:#101509;padding:9px 16px;border-radius:9px;font-size:13.5px;
+  font-weight:700;cursor:pointer;transition:.16s;
+}
+.btn-solid:hover{background:#c8ff63}
+
+/* ============ 布局 ============ */
+.container{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.layout{
+  display:grid;grid-template-columns:186px minmax(0,1fr) 268px;gap:26px;
+  padding:26px 0 10px;align-items:start;
+}
+aside.left{position:sticky;top:calc(var(--sticky-h) + 16px)}
+aside.right{position:sticky;top:calc(var(--sticky-h) + 16px);display:flex;flex-direction:column;gap:18px}
+section[id],div[id].anchor{scroll-margin-top:calc(var(--sticky-h) + 18px)}
+
+/* ============ 侧栏通用 ============ */
+.side-card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px;
+}
+.side-title{
+  font-size:12px;letter-spacing:2px;color:var(--text-3);font-weight:600;margin-bottom:11px;
+  display:flex;align-items:center;gap:8px;
+}
+.side-title::after{content:"";height:1px;flex:1;background:var(--line-soft)}
+.ch-list{display:flex;flex-direction:column;gap:2px}
+.ch-list a{
+  display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:8px;font-size:13.8px;color:var(--text-2);
+  transition:.14s;
+}
+.ch-list a span.ico{width:16px;height:16px;flex:none;opacity:.75}
+.ch-list a:hover{background:var(--panel-2);color:var(--text)}
+.ch-list a .cnt{margin-left:auto;font-size:11.5px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.ch-list a.on{background:rgba(182,242,74,.1);color:var(--brand)}
+.ch-list a.on .cnt{color:var(--brand-2)}
+
+.hot-list{counter-reset:h;display:flex;flex-direction:column;gap:1px}
+.hot-list li{counter-increment:h}
+.hot-list a{display:flex;gap:10px;padding:8px 6px;border-radius:8px;font-size:13.6px;color:var(--text-2);align-items:baseline}
+.hot-list a:hover{background:var(--panel-2);color:var(--text)}
+.hot-list a::before{
+  content:counter(h);font-size:12px;font-weight:800;color:var(--text-3);width:18px;flex:none;
+  font-variant-numeric:tabular-nums;text-align:center;
+}
+.hot-list li:nth-child(1) a::before{color:var(--accent)}
+.hot-list li:nth-child(2) a::before{color:#ffb347}
+.hot-list li:nth-child(3) a::before{color:#ffe066}
+.hot-list a small{display:block;color:var(--text-3);font-size:11.5px;margin-top:1px}
+.hot-list a .tx{flex:1;min-width:0}
+
+.update-stream{display:flex;flex-direction:column;gap:10px}
+.update-stream li{border-left:2px solid var(--line);padding-left:11px;font-size:13.2px}
+.update-stream li b{display:block;color:var(--text);font-weight:600;font-size:13.4px}
+.update-stream li span{color:var(--text-3);font-size:11.5px}
+
+/* ============ 首屏 ============ */
+.hero{
+  position:relative;overflow:hidden;border:1px solid var(--line);border-radius:20px;
+  background:linear-gradient(115deg,#161b24 0%,#141a20 45%,#18220f 100%);
+  padding:34px 34px 30px;margin-bottom:26px;
+}
+.hero::after{
+  content:"";position:absolute;right:-60px;top:-70px;width:340px;height:340px;border-radius:50%;
+  background:radial-gradient(circle at 35% 35%,rgba(182,242,74,.28),transparent 65%);filter:blur(6px);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:30px;align-items:center}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:1.5px;color:var(--brand);
+  border:1px solid rgba(182,242,74,.32);background:rgba(182,242,74,.08);
+  padding:4px 11px;border-radius:999px;margin-bottom:14px;
+}
+.hero h1{font-size:40px;letter-spacing:-.5px;line-height:1.15}
+.hero h1 .hl{
+  background:linear-gradient(92deg,var(--brand),#e6ff9c);-webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--text-2);font-size:14.8px;margin-top:14px;max-width:520px}
+.hero-actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:20px}
+.hero-stats{display:flex;gap:26px;margin-top:24px;flex-wrap:wrap}
+.hero-stats div b{display:block;font-size:21px;font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums}
+.hero-stats div span{font-size:12px;color:var(--text-3)}
+
+.hero-visual{position:relative;aspect-ratio:1/1;max-width:330px;margin-left:auto;width:100%}
+.hero-visual svg{width:100%;height:100%;overflow:visible}
+.hv-ring{transform-origin:center;animation:spin 26s linear infinite}
+.hv-ring2{transform-origin:center;animation:spin 18s linear infinite reverse}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hv-pulse{animation:pulse 3.4s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.45}50%{opacity:1}}
+.hv-fl{animation:fl 5s ease-in-out infinite}
+@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+
+/* ============ 通用板块标题 ============ */
+.block{margin-bottom:34px}
+.block-head{display:flex;align-items:flex-end;gap:14px;margin-bottom:16px;flex-wrap:wrap}
+.block-head h2{font-size:21px;letter-spacing:.2px}
+.block-head h2 i{
+  font-style:normal;color:var(--brand);font-size:13px;font-weight:700;margin-right:8px;
+  font-variant-numeric:tabular-nums;letter-spacing:1px;
+}
+.block-head .desc{font-size:13px;color:var(--text-3);margin-bottom:3px}
+.block-head .more{margin-left:auto;font-size:13px;color:var(--text-2);border-bottom:1px dashed var(--line);padding-bottom:2px}
+.block-head .more:hover{color:var(--brand);border-bottom-color:var(--brand)}
+
+/* ============ 概览 ============ */
+.overview{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;
+  font-size:14.6px;color:var(--text-2);
+}
+.overview p+p{margin-top:12px}
+.overview strong{color:var(--text);font-weight:600}
+.overview .k{color:var(--brand);font-weight:600}
+
+/* ============ 精选卡片 ============ */
+.card-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.18s;
+}
+.card:hover{transform:translateY(-3px);border-color:#3b465c;box-shadow:var(--shadow)}
+.card .thumb{position:relative;aspect-ratio:4/3;background:var(--panel-2);overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:.35s}
+.card:hover .thumb img{transform:scale(1.05)}
+.card .thumb .badge{
+  position:absolute;left:9px;top:9px;font-size:11px;font-weight:700;padding:2px 8px;border-radius:6px;
+  background:rgba(14,16,21,.82);color:var(--brand);border:1px solid rgba(182,242,74,.35);backdrop-filter:blur(4px);
+}
+.card .thumb .hot{
+  position:absolute;right:9px;bottom:9px;font-size:11.5px;padding:2px 8px;border-radius:6px;
+  background:rgba(14,16,21,.8);color:#ffd06b;backdrop-filter:blur(4px);font-variant-numeric:tabular-nums;
+}
+.card .body{padding:13px 14px 15px;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:15.4px;line-height:1.45}
+.card .tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.tag{
+  font-size:11.2px;color:var(--text-3);background:var(--panel-2);border:1px solid var(--line-soft);
+  padding:1px 7px;border-radius:5px;line-height:1.6;
+}
+.tag.b{color:var(--brand-2);border-color:rgba(182,242,74,.25);background:rgba(182,242,74,.07)}
+.card p.note{font-size:13px;color:var(--text-2);margin-top:9px;line-height:1.65;flex:1}
+.card .meta{
+  display:flex;justify-content:space-between;align-items:center;margin-top:11px;padding-top:9px;
+  border-top:1px solid var(--line-soft);font-size:11.6px;color:var(--text-3);
+}
+.card .meta .score{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
+
+/* ============ 最新更新列表 ============ */
+.upd-list{display:flex;flex-direction:column;gap:1px;background:var(--line-soft);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.upd-list li{background:var(--panel);display:flex;gap:14px;align-items:flex-start;padding:12px 16px;transition:.14s}
+.upd-list li:hover{background:var(--panel-2)}
+.upd-list .t{
+  font-size:11.6px;color:var(--text-3);width:66px;flex:none;font-variant-numeric:tabular-nums;padding-top:2px;
+}
+.upd-list .c{flex:1;min-width:0}
+.upd-list .c b{font-size:14.2px;font-weight:600;color:var(--text)}
+.upd-list .c span{display:block;font-size:12.8px;color:var(--text-2);margin-top:1px}
+.upd-list .pill{
+  flex:none;font-size:11px;padding:2px 8px;border-radius:5px;background:rgba(92,200,255,.1);
+  color:var(--accent-2);border:1px solid rgba(92,200,255,.22);margin-top:2px;
+}
+.upd-list .pill.new{background:rgba(182,242,74,.1);color:var(--brand);border-color:rgba(182,242,74,.25)}
+.upd-list .pill.live{background:rgba(255,122,89,.12);color:var(--accent);border-color:rgba(255,122,89,.28)}
+
+/* ============ 分类入口 ============ */
+.cat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cat{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);padding:14px 15px;
+  display:flex;flex-direction:column;gap:5px;transition:.16s;cursor:pointer;text-align:left;
+}
+.cat:hover{border-color:var(--brand);background:var(--panel-2)}
+.cat b{font-size:14.6px;display:flex;align-items:center;gap:7px}
+.cat b i{width:6px;height:6px;border-radius:50%;background:var(--brand);flex:none;font-style:normal}
+.cat span{font-size:12.3px;color:var(--text-3);line-height:1.5}
+.cat em{font-style:normal;font-size:11.4px;color:var(--text-3);margin-top:2px;font-variant-numeric:tabular-nums}
+
+/* ============ 深度解析 ============ */
+.deep{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px 30px;
+}
+.deep h3{font-size:17px;margin:26px 0 10px;padding-left:13px;position:relative;color:var(--text)}
+.deep h3:first-child{margin-top:0}
+.deep h3::before{
+  content:"";position:absolute;left:0;top:4px;bottom:4px;width:3px;border-radius:2px;
+  background:linear-gradient(var(--brand),var(--brand-2));
+}
+.deep p{font-size:14.5px;color:var(--text-2);margin-bottom:11px}
+.deep ul{margin:6px 0 14px;display:flex;flex-direction:column;gap:8px}
+.deep ul li{
+  font-size:14.2px;color:var(--text-2);padding-left:18px;position:relative;
+}
+.deep ul li::before{
+  content:"";position:absolute;left:2px;top:9px;width:6px;height:6px;border-radius:2px;background:var(--brand-2);opacity:.75;
+}
+.deep ul li b{color:var(--text);font-weight:600}
+.deep .quote{
+  border-left:3px solid var(--accent);background:var(--panel-2);border-radius:0 10px 10px 0;
+  padding:13px 16px;font-size:13.8px;color:var(--text-2);margin:14px 0;
+}
+.deep .quote b{color:var(--accent);font-weight:600}
+
+/* ============ 体验指南 ============ */
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.step{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:17px 18px;
+  display:flex;gap:14px;align-items:flex-start;
+}
+.step .n{
+  flex:none;width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-weight:800;
+  font-size:14px;background:rgba(182,242,74,.12);color:var(--brand);border:1px solid rgba(182,242,74,.3);
+  font-variant-numeric:tabular-nums;
+}
+.step h4{font-size:14.8px;margin-bottom:5px}
+.step p{font-size:13.2px;color:var(--text-2);line-height:1.62}
+
+/* ============ FAQ ============ */
+.faq{display:flex;flex-direction:column;gap:9px}
+.faq details{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);overflow:hidden;
+  transition:.16s;
+}
+.faq details[open]{border-color:#3d4a5f;background:var(--panel-2)}
+.faq summary{
+  cursor:pointer;padding:14px 17px;font-size:14.6px;font-weight:600;display:flex;align-items:center;gap:10px;
+  list-style:none;user-select:none;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{
+  content:"Q";flex:none;width:21px;height:21px;border-radius:6px;display:grid;place-items:center;
+  font-size:11.5px;font-weight:800;background:rgba(182,242,74,.13);color:var(--brand);
+}
+.faq summary::after{
+  content:"+";margin-left:auto;color:var(--text-3);font-size:19px;font-weight:400;transition:.2s;line-height:1;
+}
+.faq details[open] summary::after{transform:rotate(45deg);color:var(--brand)}
+.faq .ans{padding:0 17px 16px 48px;font-size:13.8px;color:var(--text-2);line-height:1.72}
+.faq .ans b{color:var(--text);font-weight:600}
+
+/* ============ 评论 ============ */
+.cmt-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cmt{
+  background:var(--panel);border:1px solid var(--line);border-radius:var(--radius-sm);padding:13px 15px;
+}
+.cmt .who{display:flex;align-items:center;gap:9px;margin-bottom:7px}
+.cmt .av{
+  width:27px;height:27px;border-radius:50%;flex:none;display:grid;place-items:center;font-size:12px;font-weight:700;
+  background:var(--panel-2);color:var(--brand-2);border:1px solid var(--line);
+}
+.cmt .who b{font-size:13.4px;font-weight:600}
+.cmt .who span{margin-left:auto;font-size:11.2px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.cmt p{font-size:13.2px;color:var(--text-2);line-height:1.66}
+.cmt p em{font-style:normal;color:var(--brand-2)}
+
+/* ============ 资讯 ============ */
+.news-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.news{
+  display:flex;gap:13px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);
+  padding:12px;transition:.16s;
+}
+.news:hover{border-color:#3b465c;background:var(--panel-2)}
+.news .pic{width:112px;flex:none;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:var(--panel-2)}
+.news .pic img{width:100%;height:100%;object-fit:cover}
+.news .tx{min-width:0;display:flex;flex-direction:column}
+.news h4{font-size:14.4px;line-height:1.45}
+.news .date{font-size:11.4px;color:var(--text-3);margin:5px 0 5px;font-variant-numeric:tabular-nums}
+.news p{font-size:12.6px;color:var(--text-2);line-height:1.6}
+
+/* ============ 相关推荐标签 ============ */
+.rel-tags{display:flex;flex-wrap:wrap;gap:9px}
+.rel-tags a{
+  font-size:13.2px;padding:6px 13px;border-radius:999px;background:var(--panel);border:1px solid var(--line);
+  color:var(--text-2);transition:.15s;
+}
+.rel-tags a:hover{border-color:var(--brand);color:var(--brand);background:rgba(182,242,74,.06)}
+.rel-tags a span{color:var(--text-3);font-size:11.5px;margin-left:5px}
+
+/* ============ 榜单 + 时间线 ============ */
+.two-col{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:18px}
+.rank-card,.tl-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:17px 18px}
+.rank-row{display:flex;align-items:center;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line-soft)}
+.rank-row:last-child{border-bottom:0;padding-bottom:0}
+.rank-row .rk{
+  width:23px;height:23px;flex:none;border-radius:7px;display:grid;place-items:center;font-size:12px;font-weight:800;
+  background:var(--panel-2);color:var(--text-3);font-variant-numeric:tabular-nums;
+}
+.rank-row:nth-child(1) .rk{background:var(--brand);color:#101509}
+.rank-row:nth-child(2) .rk{background:#ffb347;color:#20160a}
+.rank-row:nth-child(3) .rk{background:#4a556b;color:#dfe6f5}
+.rank-row .nm{flex:1;min-width:0;font-size:13.8px}
+.rank-row .nm small{display:block;font-size:11.4px;color:var(--text-3)}
+.rank-row .bar{width:74px;height:5px;border-radius:3px;background:var(--panel-2);overflow:hidden;flex:none}
+.rank-row .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--brand-2),var(--brand));border-radius:3px}
+.rank-row .val{font-size:12px;color:var(--text-3);width:44px;text-align:right;flex:none;font-variant-numeric:tabular-nums}
+
+.timeline{position:relative;padding-left:18px}
+.timeline::before{content:"";position:absolute;left:4px;top:6px;bottom:6px;width:1px;background:var(--line)}
+.timeline li{position:relative;padding-bottom:15px}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-18px;top:6px;width:9px;height:9px;border-radius:50%;
+  background:var(--panel);border:2px solid var(--brand-2);
+}
+.timeline b{font-size:13.6px;display:block}
+.timeline span{font-size:11.6px;color:var(--text-3);font-variant-numeric:tabular-nums}
+.timeline p{font-size:12.6px;color:var(--text-2);margin-top:2px}
+
+/* ============ 搜索无结果 ============ */
+.no-result{
+  display:none;padding:22px;text-align:center;color:var(--text-3);font-size:14px;
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--panel);
+}
+.filtering .block:not(.keep){display:none}
+.filtering .block.keep .card{display:none}
+.filtering .block.keep .card.hit{display:flex}
+
+/* ============ 页尾 ============ */
+footer.site{
+  border-top:1px solid var(--line);margin-top:26px;background:linear-gradient(180deg,transparent,rgba(0,0,0,.25));
+}
+.foot-in{max-width:var(--maxw);margin:0 auto;padding:36px 22px 22px}
+.foot-top{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:28px}
+.foot-brand .brand{margin-bottom:12px}
+.foot-brand p{font-size:13.2px;color:var(--text-3);max-width:280px;line-height:1.7}
+.foot-col h5{font-size:12.5px;letter-spacing:1.5px;color:var(--text-3);margin-bottom:11px;font-weight:600}
+.foot-col a{display:block;font-size:13.4px;color:var(--text-2);padding:3.5px 0}
+.foot-col a:hover{color:var(--brand)}
+.foot-bottom{
+  margin-top:28px;padding-top:16px;border-top:1px solid var(--line-soft);
+  display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:12.2px;color:var(--text-3);
+}
+.foot-bottom .links{display:flex;gap:16px;flex-wrap:wrap}
+.foot-bottom a:hover{color:var(--text-2)}
+
+/* ============ 响应式 ============ */
+@media (max-width:1120px){
+  .layout{grid-template-columns:170px minmax(0,1fr);}
+  aside.right{display:none}
+  .card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:1024px){
+  :root{--sticky-h:150px}
+  .layout{grid-template-columns:1fr;gap:22px}
+  aside.left{position:static;order:2}
+  aside.right{display:flex;position:static;order:3;flex-direction:row;flex-wrap:wrap}
+  aside.right .side-card{flex:1 1 260px}
+  main{order:1}
+  .head-in{flex-wrap:wrap;gap:12px}
+  nav.main{order:3;width:100%;overflow-x:auto;padding-bottom:2px}
+  .head-tools{margin-left:auto}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{max-width:260px;margin:0 auto}
+  .hero h1{font-size:32px}
+  .two-col{grid-template-columns:1fr}
+}
+@media (max-width:740px){
+  :root{--sticky-h:132px}
+  .container{padding:0 15px}
+  .head-in{padding:10px 15px}
+  .announce .in{padding:7px 15px;font-size:12px;gap:8px}
+  .announce .ann-links{display:none}
+  .search input{width:104px}
+  .btn-ghost{display:none}
+  .hero{padding:24px 20px 22px;border-radius:16px}
+  .hero h1{font-size:27px}
+  .hero p.lead{font-size:14px}
+  .hero-stats{gap:18px}
+  .hero-stats div b{font-size:18px}
+  .card-grid,.cat-grid,.cmt-grid,.news-grid,.steps{grid-template-columns:1fr}
+  .news .pic{width:98px}
+  .deep{padding:20px 18px}
+  .block-head h2{font-size:18.5px}
+  .block-head .more{margin-left:0}
+  .foot-top{grid-template-columns:1fr 1fr;gap:20px}
+  .foot-brand{grid-column:1/-1}
+  aside.right{flex-direction:column}
+  aside.right .side-card{flex:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-wrap">
+  <div class="announce">
+    <div class="in">
+      <span class="dot" aria-hidden="true"></span>
+      <span><strong>今天 09:30 更新：</strong>「三秒进」频道新增 14 条竖屏短剧，其中 6 条为独家首播</span>
+      <span class="ann-links">
+        <a href="/#updates">查看更新流</a>
+        <a href="/#ranking">今日创作者榜</a>
+        <a href="/#news">社区公告</a>
+      </span>
+    </div>
+  </div>
+
+  <header class="site">
+    <div class="head-in">
+      <a class="brand" href="/#top" aria-label="蘑菇tv三秒进 首页">
+        <svg class="mark" viewBox="0 0 48 48" role="img" aria-label="蘑菇tv三秒进 标志">
+          <defs>
+            <linearGradient id="mg1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#b6f24a"/>
+              <stop offset="1" stop-color="#5cc8ff"/>
+            </linearGradient>
+          </defs>
+          <rect x="2" y="2" width="44" height="44" rx="12" fill="#141a20" stroke="#2b3242"/>
+          <path d="M10 24c0-7 6.3-12 14-12s14 5 14 12z" fill="url(#mg1)" opacity=".92"/>
+          <rect x="20" y="24" width="8" height="13" rx="4" fill="#e8ebf2" opacity=".9"/>
+          <circle cx="24" cy="21" r="2.4" fill="#0e1015"/>
+          <path d="M33 33l6-6" stroke="#b6f24a" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M36 27h4v4" stroke="#b6f24a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+        <span>
+          <span class="name">蘑菇<em>tv</em>三秒进</span>
+          <span class="sub">SHORT VIDEO HUB</span>
+        </span>
+      </a>
+
+      <nav class="main" aria-label="主题导航">
+        <a href="/#top" class="on">首页</a>
+        <a href="/#channels">频道</a>
+        <a href="/#picks">精选</a>
+        <a href="/#updates">更新</a>
+        <a href="/#deep">深度</a>
+        <a href="/#guide">指南</a>
+        <a href="/#faq">问答</a>
+        <a href="/#comments">评论</a>
+      </nav>
+
+      <div class="head-tools">
+        <div class="search" role="search">
+          <input id="q" type="search" placeholder="搜条目 / 频道 / 创作者" aria-label="站内搜索">
+          <button type="button" id="qbtn">查找</button>
+        </div>
+        <button class="btn-ghost" type="button" id="clearBtn" hidden>清除</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<div class="container" id="top">
+  <div class="layout">
+
+    <!-- ========== 左栏：频道索引 ========== -->
+    <aside class="left" id="channels">
+      <div class="side-card">
+        <div class="side-title">频道索引</div>
+        <div class="ch-list">
+          <a href="/#picks" class="on"><span class="ico">▣</span>三秒进短剧<span class="cnt">328</span></a>
+          <a href="/#updates"><span class="ico">◈</span>竖屏微综<span class="cnt">194</span></a>
+          <a href="/#picks"><span class="ico">▶</span>一分钟美食<span class="cnt">246</span></a>
+          <a href="/#picks"><span class="ico">✦</span>城市漫游<span class="cnt">171</span></a>
+          <a href="/#picks"><span class="ico">◐</span>解压手工<span class="cnt">138</span></a>
+          <a href="/#picks"><span class="ico">✧</span>知识速讲<span class="cnt">205</span></a>
+          <a href="/#picks"><span class="ico">♫</span>翻唱现场<span class="cnt">163</span></a>
+          <a href="/#picks"><span class="ico">◉</span>萌宠日常<span class="cnt">289</span></a>
+          <a href="/#picks"><span class="ico">◇</span>运动跟练<span class="cnt">127</span></a>
+          <a href="/#picks"><span class="ico">✚</span>数码开箱<span class="cnt">112</span></a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- ========== 主内容 ========== -->
+    <main>
+
+      <!-- 首屏 -->
+      <section class="hero" aria-labelledby="h1">
+        <div class="hero-grid">
+          <div>
+            <span class="hero-eyebrow">短视频社区 · 竖屏内容集散地</span>
+            <h1 id="h1">蘑菇<span class="hl">tv三秒进</span></h1>
+            <p class="lead">
+              一个以竖屏短剧、微综艺与一分钟技能内容为主的短视频社区。三秒进频道是其中节奏最快的内容带，主打“开场三秒抓人、单条一分钟内讲完”的观看体验，覆盖短剧、美食、城市漫游、解压手工等十个垂类。
+            </p>
+            <div class="hero-actions">
+              <a class="btn-solid" href="/#picks">进入精选内容</a>
+              <a class="btn-ghost" href="/#updates" style="padding:9px 16px;border-radius:9px">看今日更新</a>
+            </div>
+            <div class="hero-stats">
+              <div><b>1,972</b><span>在更条目</span></div>
+              <div><b>46</b><span>本周新晋创作者</span></div>
+              <div><b>58s</b><span>单条平均时长</span></div>
+            </div>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <svg viewBox="0 0 320 320">
+              <circle cx="160" cy="160" r="122" fill="none" stroke="#2b3242" stroke-width="1"/>
+              <circle class="hv-ring" cx="160" cy="160" r="122" fill="none" stroke="#b6f24a" stroke-width="2"
+                stroke-dasharray="6 18" opacity=".55"/>
+              <circle class="hv-ring2" cx="160" cy="160" r="92" fill="none" stroke="#5cc8ff" stroke-width="1.4"
+                stroke-dasharray="3 14" opacity=".5"/>
+              <circle cx="160" cy="160" r="62" fill="#161b24" stroke="#2b3242"/>
+              <g class="hv-fl">
+                <rect x="140" y="132" width="40" height="58" rx="9" fill="none" stroke="#b6f24a" stroke-width="2.4"/>
+                <path d="M155 150l14 11-14 11z" fill="#b6f24a"/>
+              </g>
+              <g class="hv-pulse">
+                <circle cx="160" cy="38" r="4" fill="#b6f24a"/>
+                <circle cx="282" cy="160" r="3.4" fill="#5cc8ff"/>
+                <circle cx="160" cy="282" r="3.4" fill="#ff7a59"/>
+                <circle cx="38" cy="160" r="3" fill="#b6f24a" opacity=".7"/>
+              </g>
+              <text x="160" y="222" text-anchor="middle" fill="#7a8398" font-size="10.5"
+                font-family="PingFang SC,sans-serif" letter-spacing="3">3s IN</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- 01 领域概览 -->
+      <section class="block" id="overview">
+        <div class="block-head">
+          <h2><i>01</i>蘑菇tv三秒进的内容版图</h2>
+          <span class="desc">这个社区里都在拍什么、看什么</span>
+        </div>
+        <div class="overview">
+          <p>
+            蘑菇tv三秒进的核心不是长视频，而是把一件事压进六十秒以内讲完。<strong>三秒进</strong>这个词来自社区内部的一条内容准则：观众在信息流里停留的前三秒决定是否继续，因此创作者被要求在开场三秒内给出钩子——一个反转、一句冲突台词、一个正在沸腾的锅。围绕这条准则，社区自然分化出几条主线内容。
+          </p>
+          <p>
+            最庞大的是<span class="k">竖屏短剧</span>，单集 45 到 90 秒，通常用 8 到 20 集讲一个完整故事，题材集中在都市情感、职场反转和轻悬疑三类。第二类是<span class="k">竖屏微综艺</span>，时长 3 到 5 分钟，形式多为固定场景的访谈、挑战或观察类，靠人物反应而非剪辑密度取胜。第三类是<span class="k">一分钟技能内容</span>，包括美食做法、手工教程、运动跟练和数码开箱，这类内容重演示、重复看率高。
+          </p>
+          <p>
+            还有一类容易被忽略但增长很快：<span class="k">城市漫游</span>与<span class="k">解压手工</span>。前者以步行视角记录街巷、菜市场与旧居民区，单条多在 2 分钟内；后者以切割、打磨、拼装等低信息密度画面为主，主打观看时的放松感。这两类内容的共同点是几乎不依赖台词，靠画面节奏和声音设计完成表达，也是蘑菇tv三秒进在夜间时段播放完成率最高的品类。
+          </p>
+          <p>
+            当前值得关注的是短剧与微综艺的边界正在模糊：部分创作者把微综艺的人物关系拆进短剧结构里，做出“连续剧式微综艺”，单集 70 秒但需要按顺序观看。这类内容对完播率的依赖更高，也更容易形成追更习惯。
+          </p>
+        </div>
+      </section>
+
+      <!-- 02 精选内容 -->
+      <section class="block keep" id="picks">
+        <div class="block-head">
+          <h2><i>02</i>精选内容推荐</h2>
+          <span class="desc">正在更、值得先看的 9 个条目</span>
+          <a class="more" href="/#updates">全部更新 →</a>
+        </div>
+        <div class="card-grid" id="cardGrid">
+
+          <article class="card" data-kw="三秒进 短剧 都市 《电梯里的第九层》 悬疑">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/mogutv-dianti09/400/300" width="400" height="300" loading="lazy" alt="《电梯里的第九层》竖屏短剧封面">
+              <span class="badge">竖屏短剧</span>
+              <span class="hot">更新至 12 集</span>
+            </div>
+            <div class="body">
+              <h3>《电梯里的第九层》</h3>
+              <div class="tags"><span class="tag b">轻悬疑</span><span class="tag">都市</span><span class="tag">单集 70s</span></div>
+              <p class="note">一栋写字楼的电梯每晚多出第九层按钮，主角每次回家都要在楼层选择上做一次决定。每集只推进一个线索，适合通勤时按顺序连刷。</p>
+              <div class="meta"><span>11-25 更新</span><span class="score">9.1</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-kw="一分钟美食 灶台 《三分钟一碗面》 教程">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/mogutv-sanfenzhongmian/400/300" width="400" height="300" loading="lazy" alt="《三分钟一碗面》美食教程封面">
+              <span class="badge">一分钟美食</span>
+              <span class="hot">播放 128.6 万</span>
+            </div>
+            <div class="body">
+              <h3>《三分钟一碗面》</h3>
+              <div class="tags"><span class="tag b">家常面食</span><span class="tag">教程</span><span class="tag">无旁白</span></div>
+              <p class="note">全程无旁白，只保留灶火、水沸和筷子声。每集解决一种面的浇头，从葱油到番茄鸡蛋，步骤卡在三个以内，厨房新手能直接照做。</p>
+              <div class="meta"><span>11-24 更新</span><span class="score">8.8</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-kw="竖屏微综艺 《下班以后》 访谈">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/mogutv-xiabanyihou/400/300" width="400" height="300" loading="lazy" alt="《下班以后》竖屏微综艺封面">
+              <span class="badge">竖屏微综艺</span>
+              <span class="hot">播放 96.2 万</span>
+            </div>
+            <div class="body">
+              <h3>《下班以后》</h3>
+              <div class="tags"><span class="tag b">人物访谈</span><span class="tag">观察</span><span class="tag">单集 4min</span></div>
+              <p class="note">固定在一家便利店的关东煮柜台前，每期请一位普通职业者聊自己的下班时间。没有主持人提问，靠被访者自己往下讲。</p>
+              <div class="meta"><span>11-25 更新</span><span class="score">9.0</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-kw="城市漫游 步行 《走到菜市场尽头》 街巷">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/mogutv-caishichang/400/300" width="400" height="300" loading="lazy" alt="《走到菜市场尽头》城市漫游封面">
+              <span class="badge">城市漫游</span>
+              <span class="hot">播放 74.5 万</span>
+            </div>
+            <div class="body">
+              <h3>《走到菜市场尽头》</h3>
+              <div class="tags"><span class="tag b">步行视角</span><span class="tag">街巷</span><span class="tag">环境音</span></div>
+              <p class="note">一条街走到底，不剪辑、不配乐，只保留现场声。第七期走进清晨五点的水产批发区，能看到摊主如何在一小时内完成分拣。</p>
+              <div class="meta"><span>11-23 更新</span><span class="score">8.7</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-kw="解压手工 木作 《一小时的榫卯》 木工">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/mogutv-sunmao/400/300" width="400" height="300" loading="lazy" alt="《一小时的榫卯》解压手工封面">
+              <span class="badge">解压手工</span>
+              <span class="hot">播放 58.3 万</span>
+            </div>
+            <div class="body">
+              <h3>《一小时的榫卯》</h3>
+              <div class="tags"><span class="tag b">木作</span><span class="tag">无台词</span><span class="tag">长镜头</span></div>
+              <p class="note">从一块方木开始，用长镜头记录开榫、打磨、试装的全过程。没有解说，只有刨花落地的声音，适合睡前或写东西时当背景播放。</p>
+              <div class="meta"><span>11-22 更新</span><span class="score">9.2</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-kw="知识速讲 一分钟 《三个字讲清楚》 科普">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/mogutv-sangezi/400/300" width="400" height="300" loading="lazy" alt="《三个字讲清楚》知识速讲封面">
+              <span class="badge">知识速讲</span>
+              <span class="hot">播放 112.9 万</span>
+            </div>
+            <div class="body">
+              <h3>《三个字讲清楚》</h3>
+              <div class="tags"><span class="tag b">概念解释</span><span class="tag">科普</span><span class="tag">白板</span></div>
+              <p class="note">每期只解释一个词，用三个字以内的关键词做记忆锚点，配手写白板。最新一期讲“沉没成本”和“机会成本”在日常消费里的区别。</p>
+              <div class="meta"><span>11-25 更新</span><span class="score">8.9</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-kw="翻唱现场 音乐 《楼道回声》 翻唱">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/mogutv-loudaohuisheng/400/300" width="400" height="300" loading="lazy" alt="《楼道回声》翻唱现场封面">
+              <span class="badge">翻唱现场</span>
+              <span class="hot">播放 63.7 万</span>
+            </div>
+            <div class="body">
+              <h3>《楼道回声》</h3>
+              <div class="tags"><span class="tag b">无伴奏</span><span class="tag">现场收音</span><span class="tag">老歌</span></div>
+              <p class="note">在居民楼楼道里清唱，利用楼梯间的自然混响，不加后期。选曲偏向九十年代与千禧年初的华语老歌，评论区常有人补充原唱版本。</p>
+              <div class="meta"><span>11-21 更新</span><span class="score">8.6</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-kw="萌宠日常 《猫在等我回家》 猫咪">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/mogutv-maodengwo/400/300" width="400" height="300" loading="lazy" alt="《猫在等我回家》萌宠日常封面">
+              <span class="badge">萌宠日常</span>
+              <span class="hot">播放 204.1 万</span>
+            </div>
+            <div class="body">
+              <h3>《猫在等我回家》</h3>
+              <div class="tags"><span class="tag b">固定机位</span><span class="tag">猫咪</span><span class="tag">日更</span></div>
+              <p class="note">玄关一台固定机位，记录主人不在家时猫的活动路线。没有旁白与字幕，靠时间戳推进，追更的人主要看猫每天睡在哪个位置。</p>
+              <div class="meta"><span>今天 08:10 更新</span><span class="score">8.5</span></div>
+            </div>
+          </article>
+
+          <article class="card" data-kw="运动跟练 《七分钟热身》 徒手">
+            <div class="thumb">
+              <img src="https://picsum.photos/seed/mogutv-qifenzhong/400/300" width="400" height="300" loading="lazy" alt="《七分钟热身》运动跟练封面">
+              <span class="badge">运动跟练</span>
+              <span class="hot">收藏 31.2 万</span>
+            </div>
+            <div class="body">
+              <h3>《七分钟热身》</h3>
+              <div class="tags"><span class="tag b">徒手</span><span class="tag">无器械</span><span class="tag">计时</span></div>
+              <p class="note">七个动作各一分钟，屏幕角落带倒计时和呼吸提示，不需要器械。适合久坐之后跟做一遍，动作幅度小，办公室场景也能完成。</p>
+              <div class="meta"><span>11-20 更新</span><span class="score">8.4</span></div>
+            </div>
+          </article>
+
+        </div>
+        <div class="no-result" id="noResult">没有找到匹配的条目，试试「短剧」「美食」「漫游」或具体作品名。</div>
+      </section>
+
+      <!-- 03 最新更新 -->
+      <section class="block" id="updates">
+        <div class="block-head">
+          <h2><i>03</i>最新更新与热播动态</h2>
+          <span class="desc">2026 年 11 月 25 日前后陆续上线</span>
+        </div>
+        <ul class="upd-list">
+          <li><span class="t">今天 09:30</span><div class="c"><b>《电梯里的第九层》第 12 集</b><span>主角第一次按下第九层按钮，结尾出现第二个住户的工牌。</span></div><span class="pill new">新集</span></li>
+          <li><span class="t">今天 08:10</span><div class="c"><b>《猫在等我回家》日更第 214 天</b><span>猫在洗衣机上睡了整整四小时，机位记下三次翻身。</span></div><span class="pill">日更</span></li>
+          <li><span class="t">今天 07:45</span><div class="c"><b>《三分钟一碗面》葱油拌面篇</b><span>新增熬葱油的火候分段说明，评论区补充了猪油替代方案。</span></div><span class="pill new">新集</span></li>
+          <li><span class="t">昨天 21:10</span><div class="c"><b>《下班以后》第 9 期直播连麦</b><span>请到两位夜班护士，直播时长 52 分钟，已上线回放。</span></div><span class="pill live">直播回放</span></li>
+          <li><span class="t">昨天 19:20</span><div class="c"><b>《走到菜市场尽头》水产批发区篇</b><span>清晨五点开拍，单条 3 分 12 秒，未做降噪处理。</span></div><span class="pill">新集</span></li>
+          <li><span class="t">11 月 24 日</span><div class="c"><b>《三个字讲清楚》更新“机会成本”</b><span>用一顿外卖和一次加班做对照，白板图已单独发布。</span></div><span class="pill">新集</span></li>
+          <li><span class="t">11 月 23 日</span><div class="c"><b>《一小时的榫卯》燕尾榫篇上线</b><span>单条 58 分钟，是社区目前最长的解压手工条目。</span></div><span class="pill">新集</span></li>
+          <li><span class="t">11 月 22 日</span><div class="c"><b>三秒进短剧频道开放“连刷模式”</b><span>按集顺序自动播放，支持 1.5 倍速与手势跳过片头。</span></div><span class="pill new">功能</span></li>
+          <li><span class="t">11 月 21 日</span><div class="c"><b>《楼道回声》第十二期</b><span>翻唱 1998 年一首粤语老歌，原唱版本在评论区被反复贴出。</span></div><span class="pill">新集</span></li>
+          <li><span class="t">11 月 20 日</span><div class="c"><b>《七分钟热身》增加坐姿版本</b><span>同一套动作改为坐姿完成，适合办公室与膝盖不适人群。</span></div><span class="pill">新集</span></li>
+          <li><span class="t">11 月 18 日</span><div class="c"><b>竖屏微综艺频道开启冬季征集</b><span>主题为“我的下班时间”，单条 3 分钟内，12 月 5 日截止。</span></div><span class="pill new">征集</span></li>
+          <li><span class="t">11 月 16 日</span><div class="c"><b>《数码开箱》新增拆解专题</b><span>从外观展示转向内部结构拆解，首期为一台老式随身听。</span></div><span class="pill">专题</span></li>
+        </ul>
+      </section>
+
+      <!-- 04 分类入口 -->
+      <section class="block" id="cats">
+        <div class="block-head">
+          <h2><i>04</i>分类入口</h2>
+          <span class="desc">按垂类定位，点击可查看该方向内容</span>
+        </div>
+        <div class="cat-grid">
+          <a class="cat" href="/#picks"><b><i></i>竖屏短剧</b><span>都市情感、职场反转、轻悬疑，单集 45—90 秒</span><em>328 条在更</em></a>
+          <a class="cat" href="/#picks"><b><i></i>竖屏微综艺</b><span>访谈、挑战、观察类，单集 3—5 分钟</span><em>194 条在更</em></a>
+          <a class="cat" href="/#picks"><b><i></i>一分钟美食</b><span>家常菜、面食、早餐，步骤控制在三步内</span><em>246 条在更</em></a>
+          <a class="cat" href="/#picks"><b><i></i>城市漫游</b><span>步行视角、街巷、菜市场、旧居民区</span><em>171 条在更</em></a>
+          <a class="cat" href="/#picks"><b><i></i>解压手工</b><span>木作、拼装、打磨，长镜头无台词</span><em>138 条在更</em></a>
+          <a class="cat" href="/#picks"><b><i></i>知识速讲</b><span>概念解释、白板手写、三个字记忆锚点</span><em>205 条在更</em></a>
+          <a class="cat" href="/#picks"><b><i></i>翻唱现场</b><span>无伴奏、现场收音、老歌重唱</span><em>163 条在更</em></a>
+          <a class="cat" href="/#picks"><b><i></i>运动跟练</b><span>徒手、无器械、带计时与呼吸提示</span><em>127 条在更</em></a>
+        </div>
+      </section>
+
+      <!-- 05 深度解析 -->
+      <section class="block" id="deep">
+        <div class="block-head">
+          <h2><i>05</i>深度解析：三秒进频道的内容结构与判断标准</h2>
+          <span class="desc">从类型差异到观看策略</span>
+        </div>
+        <div class="deep">
+          <h3>短剧与微综艺：两种完全不同的节奏逻辑</h3>
+          <p>
+            蘑菇tv三秒进里最容易被混为一谈的是竖屏短剧和竖屏微综艺。两者都是竖屏、都能在手机上单手握持观看，但节奏逻辑相反。短剧靠压缩：一集只解决一个冲突，开场三秒就要把矛盾摆出来，剩下的时间用于反转和留钩子。微综艺靠展开：它允许前三秒只是一个人坐在那里喝水，真正的信息在后面的对话里慢慢浮出。因此判断一个条目属于哪类，看第一集的前十秒就够——十秒内出现冲突台词的是短剧，出现环境声和人物发呆的是微综艺。
+          </p>
+          <p>
+            这个差异直接决定了观看方式。短剧适合连刷，一次三到五集，断在钩子上反而更想继续；微综艺适合单集看完，中间被打断也不影响理解，但需要相对完整的注意力。把两类内容混在同一个连续观看的时段里，往往两头都不舒服。
+          </p>
+
+          <h3>一分钟技能内容的三个质量分水岭</h3>
+          <p>
+            美食、手工、运动跟练、数码开箱都属于技能型内容，时长被压到一分钟左右后，判断质量的标准其实很集中：
+          </p>
+          <ul>
+            <li><b>步骤是否可复现。</b>好的条目会把关键变量说清楚，比如油温、面团醒发时长、动作幅度，而不是只给一个成品镜头。</li>
+            <li><b>是否展示失败样本。</b>愿意放一次翻车过程的创作者，通常对流程更熟，观众也更容易定位自己的问题出在哪一步。</li>
+            <li><b>声音设计是否服务于操作。</b>切菜声、刨花声、计时提示音如果和动作同步，观看时能替代一部分解说；如果只是配了背景音乐，信息密度会明显下降。</li>
+          </ul>
+          <div class="quote">
+            <b>一个实用判断：</b>把进度条拖到中段随机停一次，如果这一帧画面单独看也能明白在做什么，这条技能内容的镜头组织大概率是合格的。
+          </div>
+
+          <h3>城市漫游与解压手工：低信息密度内容的观看价值</h3>
+          <p>
+            这两类内容常被质疑“没什么信息”，但在蘑菇tv三秒进的播放数据里，它们的夜间完播率反而最高。原因不难理解：城市漫游提供的是环境音与空间感，解压手工提供的是可预测的动作节奏。观众不需要持续判断剧情走向，也不需要记住步骤，注意力可以半放空。
+          </p>
+          <p>
+            挑选这类内容时，重点不在题材而在拍摄方式。城市漫游要看是否保留现场声、机位是否稳定、有没有强行加旁白；解压手工要看镜头是否愿意停留在一个动作上足够久。频繁切换机位、加大量转场的条目，通常会让放松感消失。
+          </p>
+
+          <h3>追更成本：怎么判断一个连载值不值得跟</h3>
+          <p>
+            短剧和连载型微综艺最大的隐性成本是追更。一个 20 集的短剧，按每集 70 秒算，总时长不到 25 分钟，但分散在两周里更新，实际占用的注意力远高于时长本身。几个可操作的判断维度：
+          </p>
+          <ul>
+            <li><b>更新是否稳定。</b>固定日更或固定周更的条目，追更心理负担小；更新时间飘忽的，容易在中途断掉。</li>
+            <li><b>单集是否独立成篇。</b>每集结尾能给出一个小结论的，即使断更也不影响已看部分的体验。</li>
+            <li><b>是否有明确的终点。</b>标注总集数的条目比“持续更新”更容易决定要不要开始。</li>
+          </ul>
+          <p>
+            反过来，如果一条短剧已经完结、总时长在半小时以内，且评分稳定在 8.5 以上，通常可以直接一次看完，不必担心追更成本。蘑菇tv三秒进的条目页会显示总集数与更新状态，这两个信息比播放量更能帮助决策。
+          </p>
+        </div>
+      </section>
+
+      <!-- 06 体验指南 -->
+      <section class="block" id="guide">
+        <div class="block-head">
+          <h2><i>06</i>观看顺序与消费路径</h2>
+          <span class="desc">第一次进入这个社区，可以按这个顺序走</span>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <span class="n">1</span>
+            <div><h4>先看单集完结的技能内容</h4><p>从一分钟美食或知识速讲入手，单条独立、不需要上下文，能最快判断自己是否适应这种时长和节奏。</p></div>
+          </div>
+          <div class="step">
+            <span class="n">2</span>
+            <div><h4>再挑一部已完结的短剧</h4><p>选总集数在 12 集以内、已完结的条目，一次性看完，感受三秒进频道的钩子结构，不必承担追更压力。</p></div>
+          </div>
+          <div class="step">
+            <span class="n">3</span>
+            <div><h4>然后进入连载型微综艺</h4><p>微综艺对注意力要求更高但节奏更慢，放在已经熟悉社区调性之后看，更容易接受它前几秒的“空白”。</p></div>
+          </div>
+          <div class="step">
+            <span class="n">4</span>
+            <div><h4>最后按场景补充低密度内容</h4><p>城市漫游与解压手工适合放在睡前、通勤或做事时当背景，不必专门安排观看时间，按场景取用即可。</p></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 07 FAQ -->
+      <section class="block" id="faq">
+        <div class="block-head">
+          <h2><i>07</i>常见问题</h2>
+          <span class="desc">关于类型、更新与选择的 6 个问答</span>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>蘑菇tv三秒进的短剧一般多久更新一次？</summary>
+            <div class="ans">多数连载短剧采用<b>日更</b>或<b>隔日更</b>，单次更新 1 到 2 集，总集数集中在 8 到 20 集之间，整部剧的更新周期通常在两周到一个月内结束。也有部分条目采用一次性放出全集的方式，条目页会标注“已完结”或“更新至第 N 集”，看这两个标记比看发布时间更可靠。</div>
+          </details>
+          <details>
+            <summary>竖屏短剧和竖屏微综艺有什么区别？</summary>
+            <div class="ans">主要差别在节奏和时长。<b>短剧</b>单集 45—90 秒，开场三秒内必须出现冲突，每集只推进一个线索；<b>微综艺</b>单集 3—5 分钟，允许慢开场，重点在人物对话与反应。判断方法很简单：看第一集前十秒，出现冲突台词的是短剧，出现环境声和人物发呆的是微综艺。</div>
+          </details>
+          <details>
+            <summary>第一次接触这个社区，从哪个条目开始看比较好？</summary>
+            <div class="ans">如果只想试水，建议先看单集独立的内容，比如《三分钟一碗面》或《三个字讲清楚》，不需要上下文，随时可以停。想体验短剧结构，可以选一部已完结、总集数在 12 集以内的作品，例如《电梯里的第九层》，一次看完比追更轻松。</div>
+          </details>
+          <details>
+            <summary>一分钟技能类内容怎么判断拍得好不好？</summary>
+            <div class="ans">看三点：<b>步骤能否复现</b>（关键变量是否说清）、<b>是否展示失败样本</b>、<b>声音是否与动作同步</b>。还有一个快捷方法：把进度条拖到中段随机停一帧，如果这一帧单独看也能明白在做什么，说明镜头组织是合格的。</div>
+          </details>
+          <details>
+            <summary>城市漫游和解压手工为什么几乎没有台词？</summary>
+            <div class="ans">这两类内容的价值在于环境音和动作节奏，而不是信息传递。加旁白或大量转场会破坏观看时的放松感，所以创作者通常保留现场声、减少剪辑点。挑选时可以重点看机位是否稳定、镜头是否愿意在一个动作上停留足够久。</div>
+          </details>
+          <details>
+            <summary>连载条目追到一半断更了怎么办？</summary>
+            <div class="ans">先看条目页是否标注了总集数。如果已标注且单集能独立成篇，已看部分通常不受影响；如果标注“持续更新”且每集强依赖上一集，建议先收藏，等更新稳定后再补。另外，固定日更或固定周更的条目，追更的心理负担明显更小。</div>
+          </details>
+        </div>
+      </section>
+
+      <!-- 08 用户评论 -->
+      <section class="block" id="comments">
+        <div class="block-head">
+          <h2><i>08</i>用户评论</h2>
+          <span class="desc">来自条目页与频道页的 14 条留言</span>
+        </div>
+        <div class="cmt-grid">
+          <div class="cmt"><div class="who"><span class="av">林</span><b>林小满</b><span>今天 10:12</span></div><p>《电梯里的第九层》第 12 集那个工牌出现得太突然了，回头重看第 3 集才发现早就埋了。这种一集一个线索的节奏确实适合通勤看。</p></div>
+          <div class="cmt"><div class="who"><span class="av">周</span><b>周末不加班</b><span>今天 09:41</span></div><p>《三分钟一碗面》的葱油篇我照着做了，火候分段说明很有用，之前一直熬糊。缺点是没讲面条本身怎么选。</p></div>
+          <div class="cmt"><div class="who"><span class="av">阿</span><b>阿柘</b><span>昨天 22:36</span></div><p>《下班以后》第 9 期那两个夜班护士聊得挺实在，没有主持人打断反而更自然。就是回放音质一般，楼道回声有点重。</p></div>
+          <div class="cmt"><div class="who"><span class="av">陈</span><b>陈默的耳机</b><span>昨天 21:05</span></div><p>解压手工那类我基本只当背景音，《一小时的榫卯》燕尾榫篇 58 分钟一口气放完，刨花声很舒服，但中间有几段机位切得有点碎。</p></div>
+          <div class="cmt"><div class="who"><span class="av">桃</span><b>桃夭夭</b><span>昨天 19:48</span></div><p>《猫在等我回家》追了两百多天，猫每天睡的位置都不一样，已经变成我睡前固定要看的一条。没有旁白这点很好。</p></div>
+          <div class="cmt"><div class="who"><span class="av">老</span><b>老周看片</b><span>11 月 24 日</span></div><p>说实话短剧看多了有点同质化，都市情感那批基本都是同一个反转套路。轻悬疑这条线还算有新东西。</p></div>
+          <div class="cmt"><div class="who"><span class="av">m</span><b>momo_2046</b><span>11 月 24 日</span></div><p>《三个字讲清楚》讲机会成本那期用外卖和加班对照，比教科书例子好懂。希望多出几期经济学相关的。</p></div>
+          <div class="cmt"><div class="who"><span class="av">南</span><b>南岸散步</b><span>11 月 23 日</span></div><p>城市漫游系列里水产批发区那集最好，清晨五点的光线和现场声都保留下来了。不爱看加旁白的版本。</p></div>
+          <div class="cmt"><div class="who"><span class="av">柒</span><b>柒月</b><span>11 月 22 日</span></div><p>连刷模式挺方便的，终于不用每集手动点下一集了。1.5 倍速对短剧来说刚好，再快就听不清台词。</p></div>
+          <div class="cmt"><div class="who"><span class="av">沈</span><b>沈知白</b><span>11 月 22 日</span></div><p>《七分钟热身》坐姿版本对膝盖不好的人很友好，动作幅度小，办公室午休时做一遍不会出汗。</p></div>
+          <div class="cmt"><div class="who"><span class="av">糖</span><b>糖水铺子</b><span>11 月 21 日</span></div><p>《楼道回声》这期翻的老歌我小时候听过，评论区好多人贴原唱版本，顺便把原唱又听了一遍。</p></div>
+          <div class="cmt"><div class="who"><span class="av">K</span><b>Kirin_9</b><span>11 月 20 日</span></div><p>数码开箱转向拆解专题之后信息量明显上来了，首期那台随身听拆得挺细，比单纯外观展示有看头。</p></div>
+          <div class="cmt"><div class="who"><span class="av">一</span><b>一只咸鱼</b><span>11 月 19 日</span></div><p>竖屏微综艺冬季征集想投一条，主题是下班时间，但三分钟内讲完感觉挺难，还在想怎么拍。</p></div>
+          <div class="cmt"><div class="who"><span class="av">白</span><b>白露未晞</b><span>11 月 18 日</span></div><p>整体内容不错，就是短剧更新太集中，同一时间好几部都在更，有点看不过来。希望条目页能有个更新日历。</p></div>
+        </div>
+      </section>
+
+      <!-- 09 相关资讯 -->
+      <section class="block" id="news">
+        <div class="block-head">
+          <h2><i>09</i>相关资讯</h2>
+          <span class="desc">社区动态与内容趋势</span>
+        </div>
+        <div class="news-grid">
+          <article class="news">
+            <div class="pic"><img src="https://picsum.photos/seed/mogutv-news-lianshua/600/400" width="600" height="400" loading="lazy" alt="三秒进短剧频道连刷模式上线公告配图"></div>
+            <div class="tx"><h4>三秒进短剧频道上线连刷模式，支持手势跳过片头</h4><div class="date">2026-11-22</div><p>按集顺序自动播放，支持 1.5 倍速与左右滑动跳过片头，连载条目的完播率在测试期上升明显。</p></div>
+          </article>
+          <article class="news">
+            <div class="pic"><img src="https://picsum.photos/seed/mogutv-news-zhengji/600/400" width="600" height="400" loading="lazy" alt="竖屏微综艺冬季征集公告配图"></div>
+            <div class="tx"><h4>竖屏微综艺冬季征集启动，主题定为“我的下班时间”</h4><div class="date">2026-11-18</div><p>单条时长限 3 分钟内，12 月 5 日截止，入选条目将在频道首页轮播一周。</p></div>
+          </article>
+          <article class="news">
+            <div class="pic"><img src="https://picsum.photos/seed/mogutv-news-chaijie/600/400" width="600" height="400" loading="lazy" alt="数码开箱拆解专题配图"></div>
+            <div class="tx"><h4>数码开箱新增拆解专题，首期拆一台老式随身听</h4><div class="date">2026-11-16</div><p>从外观展示转向内部结构拆解，后续计划覆盖随身听、掌机与早期智能手机三类设备。</p></div>
+          </article>
+          <article class="news">
+            <div class="pic"><img src="https://picsum.photos/seed/mogutv-news-caishichang/600/400" width="600" height="400" loading="lazy" alt="城市漫游菜市场系列讨论配图"></div>
+            <div class="tx"><h4>城市漫游“菜市场系列”引发讨论，现场声是否该保留成焦点</h4><div class="date">2026-11-14</div><p>多数观众支持保留环境音，部分创作者则倾向加轻音乐，频道页已开放两种版本并列展示。</p></div>
+          </article>
+          <article class="news">
+            <div class="pic"><img src="https://picsum.photos/seed/mogutv-news-jieya/600/400" width="600" height="400" loading="lazy" alt="解压手工长镜头内容配图"></div>
+            <div class="tx"><h4>解压手工类目单条时长创新高，58 分钟长镜头条目录得 9.2 分</h4><div class="date">2026-11-12</div><p>《一小时的榫卯》燕尾榫篇成为社区目前最长条目，夜间时段完播率高于同类平均值。</p></div>
+          </article>
+          <article class="news">
+            <div class="pic"><img src="https://picsum.photos/seed/mogutv-news-duanju/600/400" width="600" height="400" loading="lazy" alt="短剧题材分布调整配图"></div>
+            <div class="tx"><h4>短剧题材分布调整，轻悬疑条目数量首次超过职场反转</h4><div class="date">2026-11-09</div><p>近一个月内轻悬疑新增 27 条，职场反转为 21 条，社区推荐位也相应向悬疑线倾斜。</p></div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 10 相关推荐 -->
+      <section class="block" id="related">
+        <div class="block-head">
+          <h2><i>10</i>相关推荐</h2>
+          <span class="desc">延伸方向与具体条目索引</span>
+        </div>
+        <div class="rel-tags">
+          <a href="/#picks">连刷式短剧结构<span>12 条</span></a>
+          <a href="/#picks">无旁白技能教程<span>18 条</span></a>
+          <a href="/#picks">步行视角城市记录<span>9 条</span></a>
+          <a href="/#picks">木作与拼装长镜头<span>7 条</span></a>
+          <a href="/#picks">老歌无伴奏翻唱<span>11 条</span></a>
+          <a href="/#picks">办公室徒手跟练<span>6 条</span></a>
+          <a href="/#picks">概念解释白板系列<span>14 条</span></a>
+          <a href="/#picks">固定机位萌宠日更<span>5 条</span></a>
+        </div>
+      </section>
+
+      <!-- 11 榜单与时间线 -->
+      <section class="block" id="ranking">
+        <div class="block-head">
+          <h2><i>11</i>本周创作者榜与条目时间线</h2>
+          <span class="desc">截至 2026 年 11 月 25 日 10:00</span>
+        </div>
+        <div class="two-col">
+          <div class="rank-card">
+            <div class="side-title">创作者榜 · 本周</div>
+            <div class="rank-row"><span class="rk">1</span><span class="nm">灶台三分钟<small>一分钟美食</small></span><span class="bar"><i style="width:96%"></i></span><span class="val">96.0</span></div>
+            <div class="rank-row"><span class="rk">2</span><span class="nm">第九层剧组<small>竖屏短剧</small></span><span class="bar"><i style="width:91%"></i></span><span class="val">91.2</span></div>
+            <div class="rank-row"><span class="rk">3</span><span class="nm">关东煮柜台<small>竖屏微综艺</small></span><span class="bar"><i style="width:87%"></i></span><span class="val">87.4</span></div>
+            <div class="rank-row"><span class="rk">4</span><span class="nm">玄关机位<small>萌宠日常</small></span><span class="bar"><i style="width:83%"></i></span><span class="val">83.1</span></div>
+            <div class="rank-row"><span class="rk">5</span><span class="nm">木屑与刨花<small>解压手工</small></span><span class="bar"><i style="width:79%"></i></span><span class="val">79.6</span></div>
+            <div class="rank-row"><span class="rk">6</span><span class="nm">白板三个字<small>知识速讲</small></span><span class="bar"><i style="width:75%"></i></span><span class="val">75.3</span></div>
+            <div class="rank-row"><span class="rk">7</span><span class="nm">清晨五点出发<small>城市漫游</small></span><span class="bar"><i style="width:71%"></i></span><span class="val">71.8</span></div>
+            <div class="rank-row"><span class="rk">8</span><span class="nm">楼梯间回声<small>翻唱现场</small></span><span class="bar"><i style="width:68%"></i></span><span class="val">68.5</span></div>
+          </div>
+          <div class="tl-card">
+            <div class="side-title">条目时间线 · 十一月</div>
+            <ul class="timeline">
+              <li><b>连刷模式上线</b><span>11 月 22 日</span><p>短剧频道支持自动连播与手势跳过片头，连载条目观看路径缩短。</p></li>
+              <li><b>《一小时的榫卯》燕尾榫篇</b><span>11 月 23 日</span><p>58 分钟长镜头，成为社区目前最长的解压手工条目。</p></li>
+              <li><b>《下班以后》第九期直播</b><span>11 月 24 日</span><p>两位夜班护士连麦，回放已上线，时长 52 分钟。</p></li>
+              <li><b>《电梯里的第九层》第 12 集</b><span>今天 09:30</span><p>第二个住户工牌出现，轻悬疑主线推进到关键节点。</p></li>
+              <li><b>冬季微综艺征集进行中</b><span>11 月 18 日起</span><p>主题“我的下班时间”，12 月 5 日截止，单条限 3 分钟内。</p></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ========== 右栏：热榜 + 更新流 ========== -->
+    <aside class="right">
+      <div class="side-card">
+        <div class="side-title">今日热看</div>
+        <ol class="hot-list">
+          <li><a href="/#picks"><span class="tx">《电梯里的第九层》<small>轻悬疑 · 更新至 12 集</small></span></a></li>
+          <li><a href="/#picks"><span class="tx">《猫在等我回家》<small>萌宠 · 日更第 214 天</small></span></a></li>
+          <li><a href="/#picks"><span class="tx">《三分钟一碗面》<small>美食 · 葱油拌面篇</small></span></a></li>
+          <li><a href="/#picks"><span class="tx">《三个字讲清楚》<small>知识 · 机会成本</small></span></a></li>
+          <li><a href="/#picks"><span class="tx">《下班以后》<small>微综艺 · 第 9 期回放</small></span></a></li>
+          <li><a href="/#picks"><span class="tx">《一小时的榫卯》<small>手工 · 燕尾榫篇</small></span></a></li>
+          <li><a href="/#picks"><span class="tx">《走到菜市场尽头》<small>漫游 · 水产批发区</small></span></a></li>
+          <li><a href="/#picks"><span class="tx">《七分钟热身》<small>运动 · 坐姿版本</small></span></a></li>
+        </ol>
+      </div>
+
+      <div class="side-card">
+        <div class="side-title">实时更新流</div>
+        <ul class="update-stream">
+          <li><b>《楼道回声》第十三期已上传</b><span>今天 10:05 · 翻唱现场</span></li>
+          <li><b>《猫在等我回家》第 215 天</b><span>今天 08:10 · 萌宠日常</span></li>
+          <li><b>《三分钟一碗面》新增猪油替代方案</b><span>昨天 22:40 · 一分钟美食</span></li>
+          <li><b>《数码开箱》拆解专题第二期预告</b><span>昨天 20:15 · 数码开箱</span></li>
+          <li><b>冬季征集投稿数突破 300</b><span>11 月 24 日 · 竖屏微综艺</span></li>
+          <li><b>《七分钟热身》收藏破 31 万</b><span>11 月 23 日 · 运动跟练</span></li>
+        </ul>
+      </div>
+
+      <div class="side-card">
+        <div class="side-title">快速入口</div>
+        <div class="ch-list">
+          <a href="/#updates"><span class="ico">◷</span>今日更新<span class="cnt">14</span></a>
+          <a href="/#ranking"><span class="ico">▲</span>创作者榜<span class="cnt">8</span></a>
+          <a href="/#news"><span class="ico">✉</span>社区公告<span class="cnt">6</span></a>
+          <a href="/#faq"><span class="ico">?</span>常见问题<span class="cnt">6</span></a>
+        </div>
+      </div>
+    </aside>
+
+  </div>
+</div>
+
+<footer class="site">
+  <div class="foot-in">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a class="brand" href="/#top">
+          <svg class="mark" viewBox="0 0 48 48" role="img" aria-label="蘑菇tv三秒进 标志">
+            <rect x="2" y="2" width="44" height="44" rx="12" fill="#141a20" stroke="#2b3242"/>
+            <path d="M10 24c0-7 6.3-12 14-12s14 5 14 12z" fill="#b6f24a" opacity=".92"/>
+            <rect x="20" y="24" width="8" height="13" rx="4" fill="#e8ebf2" opacity=".9"/>
+            <circle cx="24" cy="21" r="2.4" fill="#0e1015"/>
+            <path d="M33 33l6-6" stroke="#b6f24a" stroke-width="2.4" stroke-linecap="round"/>
+            <path d="M36 27h4v4" stroke="#b6f24a" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          </svg>
+          <span><span class="name">蘑菇<em>tv</em>三秒进</span><span class="sub">SHORT VIDEO HUB</span></span>
+        </a>
+        <p>以竖屏短剧、微综艺与一分钟技能内容为主的短视频社区，三秒进频道聚焦高节奏、可独立成篇的短内容。</p>
+      </div>
+      <div class="foot-col">
+        <h5>内容频道</h5>
+        <a href="/#picks">竖屏短剧</a>
+        <a href="/#picks">竖屏微综艺</a>
+        <a href="/#picks">一分钟美食</a>
+        <a href="/#picks">城市漫游</a>
+        <a href="/#picks">解压手工</a>
+      </div>
+      <div class="foot-col">
+        <h5>社区</h5>
+        <a href="/#updates">最新更新</a>
+        <a href="/#ranking">创作者榜</a>
+        <a href="/#comments">用户评论</a>
+        <a href="/#news">相关资讯</a>
+        <a href="/#faq">常见问题</a>
+      </div>
+      <div class="foot-col">
+        <h5>关于</h5>
+        <a href="/#overview">内容版图</a>
+        <a href="/#deep">深度解析</a>
+        <a href="/#guide">观看顺序</a>
+        <a href="/#related">相关推荐</a>
+        <a href="/#cats">分类入口</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 蘑菇tv三秒进 · 页面内容为示例条目，评分与播放数据仅用于展示内容结构</span>
+      <span class="links">
+        <a href="/#top">回到顶部</a>
+        <a href="/#faq">内容说明</a>
+        <a href="/#news">公告</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('q');
+  var btn=document.getElementById('qbtn');
+  var clearBtn=document.getElementById('clearBtn');
+  var grid=document.getElementById('cardGrid');
+  var picks=document.getElementById('picks');
+  var noResult=document.getElementById('noResult');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.card'));
+
+  function norm(s){return (s||'').toLowerCase().replace(/\s+/g,'');}
+
+  function run(){
+    var kw=norm(q.value.trim());
+    if(!kw){
+      picks.classList.remove('filtering');
+      cards.forEach(function(c){c.classList.remove('hit')});
+      noResult.style.display='none';
+      clearBtn.hidden=true;
+      return;
+    }
+    clearBtn.hidden=false;
+    picks.classList.add('filtering');
+    var hits=0;
+    cards.forEach(function(c){
+      var text=norm(c.getAttribute('data-kw')+' '+c.textContent);
+      var ok=text.indexOf(kw)>-1;
+      c.classList.toggle('hit',ok);
+      if(ok)hits++;
+    });
+    noResult.style.display = hits? 'none':'block';
+    if(hits){ picks.scrollIntoView({behavior:'smooth',block:'start'}); }
+  }
+
+  btn.addEventListener('click',run);
+  q.addEventListener('keydown',function(e){ if(e.key==='Enter'){ e.preventDefault(); run(); } });
+  q.addEventListener('input',function(){ if(!q.value.trim()){ run(); } });
+  clearBtn.addEventListener('click',function(){ q.value=''; run(); q.focus(); });
+
+  document.querySelectorAll('nav.main a').forEach(function(a){
+    a.addEventListener('click',function(){
+      document.querySelectorAll('nav.main a').forEach(function(x){x.classList.remove('on')});
+      a.classList.add('on');
+    });
+  });
+})();
+</script>
+</body>
+  </html>
